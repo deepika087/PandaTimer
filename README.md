@@ -1,6 +1,9 @@
 ## PandaTimer
 A minimal macOS countdown timer that lives floating above all your windows. When time is up, a panda crashes the party.
 
+<img width="907" height="755" alt="Screenshot 2026-03-18 at 12 40 09 PM" src="https://github.com/user-attachments/assets/a039a304-4ea1-414f-b871-654470d742fb" />
+
+
 ## ✨ Features
 - Compact always-on-top window — stays visible over all apps and spaces
 - Type a time directly (MM:SS format via keyboard)
